@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スケジュール・開講日 - しずおかキッズ・プログラミング</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* カレンダー表示エリアの基本的なスタイル */
+        .calendar-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-card);
+            border: 1px solid rgba(0, 198, 255, 0.1);
+        }
+
+        .calendar-container h3 {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            color: var(--accent-color);
+        }
+
+        /* 募集要項のテーブルを再利用するための調整 */
+        .schedule-details .overview-table {
+            margin-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section id="schedule-hero">
+            <h2>開講スケジュール</h2>
+            <p>無料体験会から本講座スタートまでの日程をご確認ください。<br>
+               最新の詳細日程は随時更新されます。</p>
+        </section>
+
+        <section id="schedule-details" class="content-block">
+            <div class="schedule-details content-card-wrapper animate-block fade-from-up">
+                <h3>開講カレンダー</h3>
+                <div class="calendar-container">
+                    
+                    <p style="font-size: 1rem; font-weight: bold; color: var(--text-dark); margin-bottom: 20px;">
+                        <i class="fa-solid fa-circle-info" style="color: var(--primary-color);"></i> 
+                        日程はリアルタイムで更新されます。
+                    </p>
+                    
+                    <div class="responsive-calendar-wrapper">
+                        <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Asia%2FTokyo&showPrint=0&title=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%95%99%E5%AE%A4%E6%97%A5%E7%A8%8B%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&src=Y2FtcHVzdG9jb21tdW5pdHlzaGl6dW9rYUBnbWFpbC5jb20&src=amEuamFwYW5lc2UjaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23039be5&color=%230b8043" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div style="margin-top: 40px; text-align: center;">
+                         <p style="font-weight: 700; font-size: 1.1rem; margin-bottom: 15px;">
+                            まずは無料体験会の日程をチェック！
+                        </p>
+                        <a href="contact.html" class="cta-button">
+                            <i class="fa-regular fa-paper-plane" style="margin-right: 10px;"></i> お問合せ・最新情報を受け取る
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="overview" class="content-block section-bg">
+            <div class="content-card-wrapper text-center animate-block fade-from-up">
+                <h2>コース概要（再掲）</h2>
+                <div class="overview-table" style="margin-top: 40px;">
+                    <dl>
+                        <dt>ターゲット</dt>
+                        <dd>静岡県内の小学生（中学年〜）、中学生</dd>
+                    </dl>
+                    <dl>
+                        <dt>受講料</dt>
+                        <dd>13,000円 <span style="font-size: 0.8em; color: #777;">（全4回分・税込）</span></dd>
+                    </dl>
+                    <dl>
+                        <dt>形式</dt>
+                        <dd>週末4回の対面ワークショップ</dd>
+                    </dl>
+                    <dl>
+                        <dt>場所</dt>
+                        <dd>静岡市内の公共施設 または GUAの施設など（予定）</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Shizuoka Connect / Grow Up Academy</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

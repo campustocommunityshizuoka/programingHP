@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コース詳細 - しずおかキッズ・プログラミング</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* このページ専用のスタイル調整（既存のまま） */
+        .showcase-img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 114, 255, 0.15);
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+        .showcase-img:hover {
+            transform: scale(1.02);
+        }
+        .tech-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #00c6ff 0%, #005bea 100%);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(0, 198, 255, 0.3);
+        }
+        /* 左右交互のレイアウト用（既存のまま） */
+        .split-layout {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        /* スマホ対応（既存のまま） */
+        @media (max-width: 768px) {
+            .split-layout {
+                flex-direction: column;
+                gap: 30px;
+            }
+            .split-layout.reverse {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section id="service-hero">
+            <h2>コース詳細</h2>
+            <p>「遊ぶ」から「創る」へ。<br>本格的なツールとカリキュラムで、エンジニアへの第一歩を踏み出そう。</p>
+        </section>
+
+        <section id="case-study" class="content-block">
+            <div class="content-card-wrapper">
+                <div class="split-layout">
+                    <div style="flex: 1;" class="animate-block fade-from-left">
+                        <span class="tech-badge">制作事例</span>
+                        <h3>人気の「スイカゲーム」を<br>自分の手で作ろう！</h3>
+                        <p>あの大人気パズルゲームも、仕組みを知れば自分で作れます。「果物がぶつかったら進化する」「箱から溢れたらゲームオーバー」といったルールを、Scratchのブロックを組み立ててプログラミングします。</p>
+                        <ul style="list-style: none; padding: 0; margin-top: 20px; color: #556b82;">
+                            <li><i class="fa-solid fa-check" style="color: #00c6ff; margin-right: 8px;"></i> 物理演算（物が落ちる動き）</li>
+                            <li><i class="fa-solid fa-check" style="color: #00c6ff; margin-right: 8px;"></i> 当たり判定のロジック</li>
+                            <li><i class="fa-solid fa-check" style="color: #00c6ff; margin-right: 8px;"></i> 変数を使ったスコア計算</li>
+                        </ul>
+                    </div>
+                    <div style="flex: 1;" class="animate-block fade-from-right">
+                        <img src="images/prog.png" alt="Scratchで作るスイカゲームの画面" class="showcase-img">
+                        <p style="text-align: center; font-size: 0.8rem; color: #888;">※実際の開発画面イメージ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roadmap" class="content-block section-bg">
+            <div class="content-card-wrapper">
+                <div class="split-layout reverse">
+                    <div style="flex: 1;" class="animate-block fade-from-left">
+                        <img src="images/roadmap.png" alt="オリジナルのロードマップツール" class="showcase-img">
+                    </div>
+                    <div style="flex: 1;" class="animate-block fade-from-right">
+                        <span class="tech-badge">独自開発ツール</span>
+                        <h3>迷わないから、挫折しない。<br>「ロードマップ」で成長を可視化。</h3>
+                        <p>「次になにをすればいいの？」と迷わせません。<br>生徒一人ひとりの進捗に合わせて、次にやるべきステップが一目でわかる「学習ロードマップ」を用意しています。</p>
+                        
+                        <div style="background: #f8fbff; padding: 20px; border-radius: 12px; margin-top: 20px; border: 1px solid rgba(0,198,255,0.2);">
+                            <h4 style="margin: 0 0 10px 0; font-size: 1rem; color: #005bea;">
+                                <i class="fa-solid fa-laptop-code"></i> 学生エンジニアが独自開発
+                            </h4>
+                            <p style="font-size: 0.9rem; margin-bottom: 10px;">
+                                この「ロードマップクリエーター」は、講師を務める工学部の学生チームが独自に開発したWebアプリです。私たち自身の技術力も、教室の信頼の証です。
+                            </p>
+                            <a href="https://roadmap-creator-snowy.vercel.app/" target="_blank" rel="noopener noreferrer" style="font-size: 0.9rem; font-weight: bold; text-decoration: underline; color: var(--accent-color);">
+                                実際のアプリを見る <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="content-block">
+            <div class="content-card-wrapper text-center">
+                <h2>募集要項</h2>
+                <div class="overview-table" style="margin-top: 40px;">
+                    <dl>
+                        <dt>ターゲット</dt>
+                        <dd>静岡県内の小学生（中学年〜）、中学生</dd>
+                    </dl>
+                    <dl>
+                        <dt>受講料</dt>
+                        <dd>13,000円 <span style="font-size: 0.8em; color: #777;">（全4回分・税込）</span></dd>
+                    </dl>
+                    <dl>
+                        <dt>定員</dt>
+                        <dd>各回 10名程度（先着順）</dd>
+                    </dl>
+                    <dl>
+                        <dt>場所</dt>
+                        <dd>静岡市内の公共施設 / GUA施設等</dd>
+                    </dl>
+                    <dl>
+                        <dt>持ち物</dt>
+                        <dd>ノートパソコン（貸出あり・要予約）、筆記用具</dd>
+                    </dl>
+                </div>
+                
+                <div style="margin-top: 50px;">
+                    <p style="font-weight: bold; margin-bottom: 20px;">まずはLINEで最新情報を受け取ろう！</p>
+                    <a href="contact.html" class="cta-button">
+                        <i class="fa-regular fa-paper-plane" style="margin-right: 10px;"></i> お問合せ・登録はこちら
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Shizuoka Connect / Grow Up Academy</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
